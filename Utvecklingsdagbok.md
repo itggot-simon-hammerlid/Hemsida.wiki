@@ -6,7 +6,7 @@ Jag har gjort min repo och skissat hur mitt gridsystem skall se ut på hemsidan.
 
 ## Vad har du lärt dig/vad var svårt?
 
-Hur man gör, synkar och uppdaterar en repo.
+Hur man gör, synkar och uppdaterar en repo. Har inte helt lärt mig hur GitHub fungerar.
 
 ## Vad ska du göra nästa gång?
 
