@@ -1,3 +1,17 @@
+# 2018-01-26
+
+## Vad har jag gjort idag?
+
+Har börjat göra divs, fixa med grid och media quieries.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Lärde mig hur man sätter en bild bredvid html titeln.
+
+## Vad ska jag göra nästa gång?
+
+Göra huvud sidan
+
 # 2018-01-19
 
 ## Vad har jag gjort idag?
