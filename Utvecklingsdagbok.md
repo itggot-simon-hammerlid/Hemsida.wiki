@@ -1,3 +1,17 @@
+# 2018-02-02
+
+## Vad har jag gjort idag?
+
+Jag har gjort en Header och börjat med min footer.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Har inte helt vant mig vid media queries (har dessutom glömt en del css) och har därför bara suttit med små problem.
+
+## Vad ska jag göra nästa gång?
+
+Body och footer
+
 # 2018-01-26
 
 ## Vad har jag gjort idag?
