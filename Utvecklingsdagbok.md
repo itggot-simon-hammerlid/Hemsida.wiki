@@ -1,3 +1,17 @@
+# 2018-02-09
+
+## Vad har jag gjort idag?
+
+Idag har jag jobbat med min header och footer samt olika delar på hemsidan. Har jobbat ganska generellt.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Allt gick bra idag, lärde mig inte något speciellt.
+
+## Vad ska jag göra nästa gång?
+
+Göra min meny.
+
 # 2018-02-02
 
 ## Vad har jag gjort idag?
