@@ -1,3 +1,17 @@
+# 2018-03-02
+
+## Vad har jag gjort idag?
+
+Jag har fixat mycket med html koden och css koden på min första sida.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har lärt mig att man kan ha grids i andra grids.
+
+## Vad ska jag göra nästa gång?
+
+Göra klart min första sida.
+
 # 2018-02-09
 
 ## Vad har jag gjort idag?
