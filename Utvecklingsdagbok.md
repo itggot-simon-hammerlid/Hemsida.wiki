@@ -2,6 +2,20 @@
 
 ## Vad har jag gjort idag?
 
+Jag har gjort länkar till min delsidor.
+
+## Vad har jag lärt mig/ vad var svårt?
+
+Jag har haft stora svårigheter i att ändra på länkarna's utseende och att få header och footer att samarbeta med min meny div.
+
+## Vad ska jag göra nästa gång? 
+
+Felsöka min css kod.
+
+# 2018-03-02
+
+## Vad har jag gjort idag?
+
 Jag har fixat mycket med html koden och css koden på min första sida.
 
 ## Vad har jag lärt mig/vad var svårt?
@@ -10,7 +24,7 @@ Jag har lärt mig att man kan ha grids i andra grids.
 
 ## Vad ska jag göra nästa gång?
 
-Göra klart min första sida.
+Göra klart länkar och förbättra sidan.
 
 # 2018-02-09
 
