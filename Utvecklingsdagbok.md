@@ -1,3 +1,17 @@
+# 2018-03-08
+
+## Vad har jag gjort idag?
+
+Jag har gjort en delsida, på den delsidan använde jag mig av js och input.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har lärt mig hur man anropar en js fil och hur js fungerar i kombination med html. Jag har också lärt mig en del om hur <input> fungerar.
+
+## Vad ska jag göra nästa gång?
+
+Inlämning
+
 # 2018-03-02
 
 ## Vad har jag gjort idag?
