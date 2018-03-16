@@ -1,3 +1,21 @@
+# 2018-03-16
+
+## Vad har gjort idag?
+
+Kollat på Photoshop videor och läst på hur stasis och .erb funkar.
+
+## Vad gick bra?
+
+Lärt mig hur man använder stasis och .erb.
+
+## Vad har jag lärt mig/vad var svårt-
+
+Lärt mig hur man använder stasis och .erb.
+
+## Vad ska jag göra nästa gång?
+
+Implementera stasis och sätta in en photoshoppad bild.
+
 # 2018-03-08
 
 ## Vad har jag gjort idag?
