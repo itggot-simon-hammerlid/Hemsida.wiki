@@ -1,3 +1,21 @@
+# 2018-03-23
+
+## Vad har jag gjort idag?
+
+Omvandlat mina filer till erb och anpassat dem till stasis.
+
+## Vad gick bra?
+
+Stasis funkar
+
+## Vad har jag lärt mig/vad var svårt?
+
+Det var svårt med stasis och jag vet inte hur jag skall få en css fil att funka med båda mina sidor.
+
+## Vad ska jag göra nästa gång?
+
+Försöka få min css fil att funka med båda sidor och lägga in en photoshoppad bild.
+
 # 2018-03-16
 
 ## Vad har gjort idag?
@@ -8,7 +26,7 @@ Kollat på Photoshop videor och läst på hur stasis och .erb funkar.
 
 Lärt mig hur man använder stasis och .erb.
 
-## Vad har jag lärt mig/vad var svårt-
+## Vad har jag lärt mig/vad var svårt?
 
 Lärt mig hur man använder stasis och .erb.
 
